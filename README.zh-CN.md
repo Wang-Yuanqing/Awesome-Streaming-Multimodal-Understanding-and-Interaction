@@ -7,8 +7,8 @@
 [English](README.md) | **简体中文**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![论文数](https://img.shields.io/badge/papers-110-blue)
-![更新日期](https://img.shields.io/badge/updated-2026--10--21-green)
+![论文数](https://img.shields.io/badge/papers-111-blue)
+![更新日期](https://img.shields.io/badge/updated-2026--12--21-green)
 [![欢迎贡献](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 
 </div>
@@ -170,6 +170,7 @@
 
 | 日期 | 评测基准 | 评测内容 | 资源 |
 | :--- | :--- | :--- | :--- |
+| 2026.12 | [**AICC Bench**](https://arxiv.org/abs/2612.30293) | 评估全双工语音助手能否根据已有证据判断是否需要再次检索，并在用户再次开口前给出正确答案。 | [代码](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts) · [数据](https://huggingface.co/datasets/sungguk/aicc-bench) |
 | 2026.10 | [**DIVE**](https://arxiv.org/abs/2610.28405) | 全双工视觉交互中的持续参与、回复修正、发言决策与回应时机。 | — |
 | 2026.10 | [**FastBench**](https://arxiv.org/abs/2610.12427) | 高动态视频流中的快速事件与细粒度时间感知。 | [代码](https://github.com/Ashone3/FastBench) |
 | 2026.06 | [**EgoSAT**](https://arxiv.org/abs/2606.24422) | 第一人称流式场景中的过去、当前与未来推理，以及可回答性和置信度诊断。 | [代码](https://github.com/leiyj23/EgoSAT) · [项目](https://leiyj23.github.io/EgoSAT/) |
