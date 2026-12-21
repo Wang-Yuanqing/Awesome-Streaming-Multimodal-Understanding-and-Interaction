@@ -7,8 +7,8 @@
 **English** | [简体中文](README.zh-CN.md)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers](https://img.shields.io/badge/papers-110-blue)
-![Updated](https://img.shields.io/badge/updated-2026--10--21-green)
+![Papers](https://img.shields.io/badge/papers-111-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--21-green)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 
 </div>
@@ -170,6 +170,7 @@ Offline audiovisual reasoning, general hearing, and image-grounded speech intera
 
 | Date | Benchmark | What it tests | Resources |
 | :--- | :--- | :--- | :--- |
+| 2026.12 | [**AICC Bench**](https://arxiv.org/abs/2612.30293) | Whether a full-duplex assistant needs another search given earlier results and delivers a correct answer before the caller resumes. | [Code](https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts) · [Data](https://huggingface.co/datasets/sungguk/aicc-bench) |
 | 2026.10 | [**DIVE**](https://arxiv.org/abs/2610.28405) | Full-duplex visual engagement, response revision, participation decisions, and timing. | — |
 | 2026.10 | [**FastBench**](https://arxiv.org/abs/2610.12427) | Fast events and fine temporal perception in high-dynamic video streams. | [Code](https://github.com/Ashone3/FastBench) |
 | 2026.06 | [**EgoSAT**](https://arxiv.org/abs/2606.24422) | Egocentric past, present, and future reasoning with answerability and confidence diagnostics. | [Code](https://github.com/leiyj23/EgoSAT) · [Project](https://leiyj23.github.io/EgoSAT/) |
