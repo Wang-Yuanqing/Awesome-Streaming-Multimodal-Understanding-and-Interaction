@@ -170,6 +170,7 @@ Offline audiovisual reasoning, general hearing, and image-grounded speech intera
 
 | Date | Benchmark | What it tests | Resources |
 | :--- | :--- | :--- | :--- |
+| 2026.11 | [**IVG-Bench**](https://arxiv.org/abs/2611.08286) | Closed-loop multi-turn assistance to simulated human users acting in interactive visual worlds (cooking, household, mobile UI), including proactive intervention and user-mistake detection. | [Code](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym) · [Dataset](https://huggingface.co/datasets/michaelzch001/IVG-Bench) |
 | 2026.10 | [**DIVE**](https://arxiv.org/abs/2610.28405) | Full-duplex visual engagement, response revision, participation decisions, and timing. | — |
 | 2026.10 | [**FastBench**](https://arxiv.org/abs/2610.12427) | Fast events and fine temporal perception in high-dynamic video streams. | [Code](https://github.com/Ashone3/FastBench) |
 | 2026.06 | [**EgoSAT**](https://arxiv.org/abs/2606.24422) | Egocentric past, present, and future reasoning with answerability and confidence diagnostics. | [Code](https://github.com/leiyj23/EgoSAT) · [Project](https://leiyj23.github.io/EgoSAT/) |
