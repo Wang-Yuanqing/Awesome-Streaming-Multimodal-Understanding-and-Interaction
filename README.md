@@ -7,8 +7,8 @@
 **English** | [简体中文](README.zh-CN.md)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers](https://img.shields.io/badge/papers-110-blue)
-![Updated](https://img.shields.io/badge/updated-2026--10--21-green)
+![Papers](https://img.shields.io/badge/papers-111-blue)
+![Updated](https://img.shields.io/badge/updated-2026--12--30-green)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 
 </div>
@@ -135,6 +135,7 @@ Offline audiovisual reasoning, general hearing, and image-grounded speech intera
 
 | Date | Paper | Core idea | Resources |
 | :--- | :--- | :--- | :--- |
+| 2026.12 | [**TickCUA**](https://arxiv.org/abs/2612.44286) | Remembers a brief alert in an RGB stream and clicks the matching report after the job list is reordered. | [Code](https://huggingface.co/sungguk/TickCUA-0.2M) · [Demo](https://sunggukcha.github.io/tickcua/) |
 | 2026.10 | [**OneStreamer**](https://arxiv.org/abs/2610.01762) | Jointly learns factual caption memory and evidence-timed proactive responses. | [Code](https://github.com/MCG-NJU/OneStreamer) · [Project](https://mcg-nju.github.io/OneStreamer/) |
 | 2026.06 | [**LyraV**](https://arxiv.org/abs/2606.06991) | Interleaves arriving frames and text decoding within real-time frame budgets. | — |
 | 2026.03 | [**StreamingClaw**](https://arxiv.org/abs/2603.22120) | Connects live multimodal perception, shared memory, proactive reasoning, and tools. | [Project](https://jackyu6.github.io/StreamingClaw-Page/) |
