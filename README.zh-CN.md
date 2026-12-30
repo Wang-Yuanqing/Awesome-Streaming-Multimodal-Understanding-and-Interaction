@@ -7,8 +7,8 @@
 [English](README.md) | **简体中文**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![论文数](https://img.shields.io/badge/papers-110-blue)
-![更新日期](https://img.shields.io/badge/updated-2026--10--21-green)
+![论文数](https://img.shields.io/badge/papers-111-blue)
+![更新日期](https://img.shields.io/badge/updated-2026--12--30-green)
 [![欢迎贡献](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 
 </div>
@@ -135,6 +135,7 @@
 
 | 日期 | 论文 | 核心思路 | 资源 |
 | :--- | :--- | :--- | :--- |
+| 2026.12 | [**TickCUA**](https://arxiv.org/abs/2612.44286) | 在连续的 RGB 画面中记住短暂的状态提示，列表重新排序后点击对应的报告。 | [代码](https://huggingface.co/sungguk/TickCUA-0.2M) · [演示](https://sunggukcha.github.io/tickcua/) |
 | 2026.10 | [**OneStreamer**](https://arxiv.org/abs/2610.01762) | 联合学习事实描述记忆与主动回应，依据证据确定回应时机。 | [代码](https://github.com/MCG-NJU/OneStreamer) · [项目](https://mcg-nju.github.io/OneStreamer/) |
 | 2026.06 | [**LyraV**](https://arxiv.org/abs/2606.06991) | 在每帧的实时处理时限内，交错处理新到帧与文字解码。 | — |
 | 2026.03 | [**StreamingClaw**](https://arxiv.org/abs/2603.22120) | 将实时多模态感知、共享记忆、主动推理与工具调用结合。 | [项目](https://jackyu6.github.io/StreamingClaw-Page/) |
